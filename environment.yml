@@ -1,0 +1,28 @@
+name: distributeddl
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch>=2.3.0
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1
+  - pip
+  - jupyter
+  - jupyterlab
+  - ipywidgets
+  - matplotlib
+  - numpy
+  - tqdm
+  - pip:
+    - transformers>=4.40.0
+    - datasets
+    - accelerate
+    - fairscale
+    - deepspeed
+    - sentencepiece
+    - tiktoken
+    - requests
